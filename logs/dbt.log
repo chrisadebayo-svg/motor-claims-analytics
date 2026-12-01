@@ -1,0 +1,73 @@
+[0m18:10:54.610542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002703D40C410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027040C115D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027041C90410>]}
+
+
+============================== 18:10:54.623818 | 2e916250-7b76-4e41-8476-1c5d0b7a4eb7 ==============================
+[0m18:10:54.623818 [info ] [MainThread]: Running with dbt=1.11.11
+[0m18:10:54.625829 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chris\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:26:55.961369 [debug] [MainThread]: Starter project path: C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\include\starter_project
+[0m18:26:56.079131 [info ] [MainThread]: 
+Your new dbt project "motor_claims" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:26:56.079131 [info ] [MainThread]: Setting up your profile.
+[0m18:27:05.538133 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m18:27:05.538133 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m18:27:05.538133 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m18:29:55.814670 [error] [MainThread]: Encountered an error:
+
+[0m18:29:55.863845 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chris\AppData\Local\Programs\Python\Python311\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m18:29:55.867083 [debug] [MainThread]: Command `dbt init` failed at 18:29:55.867083 after 1141.39 seconds
+[0m18:29:55.868344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027041D00550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027051EBE450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027040CBF410>]}
+[0m18:29:55.870365 [debug] [MainThread]: Flushing usage events
+[0m18:29:56.865716 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:35:19.178272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002367F0B33D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002367F14B150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002367F0C1AD0>]}
+
+
+============================== 18:35:19.182512 | cd3c1bbc-e217-44d4-b5ff-bf4429e6a115 ==============================
+[0m18:35:19.182512 [info ] [MainThread]: Running with dbt=1.12.7
+[0m18:35:19.182512 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\chris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init motor_claims --skip-profile-setup', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m18:35:19.335467 [info ] [MainThread]: A project called motor_claims already exists here.
+[0m18:35:19.338377 [debug] [MainThread]: Command `dbt init` succeeded at 18:35:19.337215 after 0.34 seconds
+[0m18:35:19.338377 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023677512C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002367F14AC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002367F14B110>]}
+[0m18:35:19.340648 [debug] [MainThread]: Flushing usage events
+[0m18:35:20.402985 [debug] [MainThread]: An error was encountered while trying to flush usage events

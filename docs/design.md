@@ -86,14 +86,3 @@ Both facts share all four conformed dimensions, so claims and premium can be com
 | Customers who change postcode mid-policy | ~5% of customers | SCD Type 2 history and point-in-time joins |
 | Claims reported 30+ days after the incident | ~10% of claims | Late-arriving data in the incremental model |
 
-## Out of scope (known simplifications)
-
-- Mid-term adjustments and cancellations with refunds (earned premium assumes the policy runs its full term)
-- History of reserve changes (only the current reserve is held)
-- IBNR (incurred but not reported) reserves
-- Reopened claims
-
-## Open questions
-
-- Should region come from the customer's postcode or the vehicle's overnight postcode? (Currently customer.)
-- Should open-claims ageing count from incident date or reported date? (Currently reported date.)
